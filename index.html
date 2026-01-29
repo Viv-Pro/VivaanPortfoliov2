@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivaan Nanda | Portfolio</title>
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --primary-blue: #1a3a5f;
+            --accent-red: #a31621;
+            --light-gray: #f4f4f4;
+            --white: #ffffff;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-gray);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: var(--primary-blue);
+            padding: 1rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-red);
+        }
+
+        /* Content Sections */
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            background: var(--white);
+            padding: 40px;
+            border-top: 5px solid var(--accent-red);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            min-height: 500px;
+        }
+
+        section {
+            display: none; /* Hide all sections by default */
+        }
+
+        section.active {
+            display: block; /* Show only the active section */
+        }
+
+        h1, h2 {
+            color: var(--primary-blue);
+            border-bottom: 2px solid var(--light-gray);
+            padding-bottom: 10px;
+        }
+
+        /* Home Page Styling */
+        .hero {
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            border-bottom: none;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #555;
+        }
+
+        /* Projects & Resume Styling */
+        .item {
+            margin-bottom: 30px;
+        }
+
+        .item h3 a {
+            color: var(--accent-red);
+            text-decoration: none;
+        }
+
+        .item h3 a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact Form */
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input, textarea {
+            margin-bottom: 15px;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .btn {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-red);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About Me</a>
+        <a onclick="showPage('projects')">Projects</a>
+        <a onclick="showPage('resume')">Resume</a>
+        <a onclick="showPage('contact')">Contact</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="home" class="active">
+            <div class="hero">
+                <h1>Vivaan Nanda</h1>
+                <p>High School Student | Aspiring Data Scientist</p>
+                <hr style="width: 50%; border: 0.5px solid var(--light-gray); margin: 20px auto;">
+                <p>Welcome to my professional portfolio. Explore my journey in data science and machine learning.</p>
+                <div style="margin-top: 30px;">
+                    <a class="btn" onclick="showPage('about')">Learn More About Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h1>About Me</h1>
+            <p>Welcome! My name is Vivaan Nanda, and I am a high school student at Emerald High School. In the future, I would like to pursue a career in data science. To become a data scientist, I want to take all the courses in high school that are related to data science and will help me. I will go to a university with a major in Data Science and another minor to specialize in a certain domain. After graduating, I will apply for jobs and do interviews to get a job. I want to become a data scientist because data is everywhere and can be used in a variety of domains, benefiting everyone. 
+            <br><br>
+            I am a considerate, diplomatic, and friendly person, which has shaped my growth as a student and a future data scientist. I was able to get PCAP certified by Python Institute and was a Python mentor for the STEM club.  I have also shown  leadership and discipline through my involvement in archery and martial arts, where consistent training has taught me focus and patience. I am also the president of the Data Science for Data Minds club. These have helped me develop strong analytical and communication skills that directly support my interest in data science.
+            <br><br>
+            My school courses and independent learning have allowed me to build skills in Python, data visualization, and foundational machine learning techniques. These experiences have strengthened my ability to learn quickly, collaborate, and manage projects from start to finish.
+            Thank you for taking the time to learn more about my goals, experiences, and interests. I hope this page has provided a clear picture of the qualities I will continue to build as I pursue a future in data science. I invite you to explore the rest of my site to view my projects and the work that reflects my growth as a student and developing professional.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h1>My Projects</h1>
+            <div class="item">
+                <h3><a href="https://docs.google.com/videos/d/1rqM0kesko-pV9fPSnhGJbjxkXzcna_Oy50oiJTCByKY/edit?usp=sharing" target="_blank">01. InterVIEW Questionnaire</a></h3>
+                <p>This InterVIEW Questionnaire is a project I completed that interviews the user on a series of questions. The user can input their answer by either writing in the field or using speech to text. All the answers are saved to a local database and can be retrieved, cleared, or even exported as a CSV file. 
+                </p>
+            </div>
+            <div class="item">
+                <h3><a href="https://docs.google.com/videos/d/1ygWH6HSTh19yq8O4fuXvp0wdi_yhp1S1z-NzG8Kupz0/edit?usp=sharing" target="_blank">02. Tectonic</a></h3>
+                <p>Me and a group of 3 created Tectonic, which allows the user to either test their knowledge on earthquakes and whether they will be able to survive one in a fun game, or fetch some earthquake data for a location of their choice. This is my biggest project yet comprising of Python, HTML, CSS, and Javascript. 
+                </p>
+            </div>
+        </section>
+
+        <section id="resume">
+            <h1>Resume</h1>
+            <h2>Education</h2>
+            <p><strong>Your High School</strong><br>Expected Graduation: 2028</p>
+            
+            <h2>Skills</h2>
+            <ul>
+                <li>Data Science</li>
+                <li>Web Development</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h1>Contact Me</h1>
+            <p>If you'd like to get in touch, please fill out the form below:</p>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="button" class="btn" onclick="alert('Message Sent!')">Send Message</button>
+            </form>
+        </section>
+
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            // 1. Get all sections
+            const sections = document.querySelectorAll('section');
+            
+            // 2. Loop through sections and remove the 'active' class
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // 3. Add the 'active' class to the section we want to see
+            document.getElementById(pageId).classList.add('active');
+
+            // 4. Scroll to top automatically
+            window.scrollTo(0, 0);
+        }
+    </script>
+
+</body>
+</html>
